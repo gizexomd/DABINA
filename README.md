@@ -10,4 +10,10 @@ Dedicated WhatsApp share buttons for Excel, original video, processed video and 
 
 V3.2.1: live origin axes at O/28, aligned with the existing marker-relative coordinate basis; hidden when O is missing or duplicated. Keep O fixed and upright for horizontal X and vertical Y. No measurement-engine change.
 
-V3.3.0: scientific HTML report, sparse optical plots and screened sectional estimates. Generate after stop; no physical validation.
+V3.3.1: scientific HTML report, sparse optical plots and screened sectional estimates. Generate after stop; no physical validation.
+
+V3.3.1: Mode B nominal gauge length defaults to 250 mm; editable installation checks default to ±5 mm and ±1 degree. Freeze reference, check all eight pairs, then start. Actual calibrated lengths drive strain. Excel includes Geometry and Gauge_history sheets; report includes frozen geometry. Existing camera and metrological limitations remain.
+
+V3.3.2: separate load readiness, persistent start errors, independent scheduler, missed-start unlock, fixed CAL pixel scale, relative stability threshold. Optical reference still mandatory. Live Safari not tested.
+
+V3.3.3: live calibration diagnostics, automatic valid reference freeze on start/arm, current marker check, updated manifest. Five frames and 0.5% scale spread retained. Live Safari testing pending.
