@@ -1,2 +1,2 @@
-# DABINA
-DABINA — A scientific research software platform for smartphone-based optical deformation measurement, structural mechanics analysis, neutral-axis migration, surface mesh reconstruction, and strain visualization of reinforced concrete beams.
+# DABINA Mobile — scheduled acquisition preview
+Upload these files to a GitHub repository root, enable Pages from main / root, open HTTPS URL in Safari. Open camera and prepare reference, choose role, enter future local HH:MM:SS today, arm. Keep Safari foreground and screen awake. Stop and use export buttons to save data/video to Files. Load role records display video, not OCR. This build retains the earlier mobile prism/beam tracking and ruler calibration; it is not desktop feature parity. Original video only; browser timestamps are callback times, not encoded frame timestamps. Safari testing pending.
