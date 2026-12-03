@@ -1,4 +1,6 @@
-# DABINA Mobile V3.1.8
-Upload all files to GitHub Pages root. Open index.html?v=3181 over HTTPS.
+# DABINA Mobile V3.1.9
+Upload all files to GitHub Pages root. Open index.html?v=3191 over HTTPS.
 Sequential interface based on supplied reference; three desktop-style modes retained. All optical modes require O/28, CAL1/29, CAL2/30 and mode targets. Enter actual centre baseline, hold stationary, freeze reference. Arm future HH:MM:SS on both devices, same timezone and synchronized clocks. Keep foreground and screen awake. Load role records display video, not OCR. Save exports before closing.
 Mobile detector is the existing threshold-based ArUco decoder, not desktop ECC; small/rotated/perspective targets may fail. Similarity calibration, provisional measurements, no validated NA reconstruction. Original video resolution and processed recording depend on browser. No physical Safari or synchronization validation.
+
+V3.1.9: native-resolution detection, three threshold passes, local contrast decoding, unique one-bit correction, diagonal-intersection centre. No subpixel refinement; physical validation required.
